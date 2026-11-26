@@ -3,19 +3,19 @@ import giftData from '@/lib/giftData'
 import GiftClient from '@/components/GiftClient'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://agiftforyouuu.vercel.app'),
+  metadataBase: new URL('https://happy1stanniversary-indol.vercel.app/'),
   title: 'Happy anniversary ! ',
   description: 'A special anniversary message🤍',
   openGraph: {
     title: 'Happy Anniversary ',
     description: 'A special anniversary message🤍',
-    url: 'https://agiftforyouuu.vercel.app',
+    url: 'https://happy1stanniversary-indol.vercel.app',
     siteName: 'Anniversary Gift',
     type: 'website',
     images: [
       {
-        url: 'https://agiftforyouuu.vercel.app/images/og-cat.jpg',
-        secureUrl: 'https://agiftforyouuu.vercel.app/images/og-cat.jpg',
+        url: 'https://happy1stanniversary-indol.vercel.app/images/og-cat.jpg',
+        secureUrl: 'https://happy1stanniversary-indol.vercel.app/images/og-cat.jpg',
         width: 1200,
         height: 630,
         type: 'image/jpeg',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Happy Anniversary! ',
     description: 'A special anniversary message 🤍',
-    images: ['https://agiftforyouuu.vercel.app/images/og-cat.jpg'],
+    images: ['https://happy1stanniversary-indol.vercel.app/images/og-cat.jpg'],
   },
 }
 
